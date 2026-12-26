@@ -3486,6 +3486,14 @@
           "jmeter-core",
           "jmeter-components"
         ]
+      },
+      "4.2.0": {
+        "changes": "NEW: Chaos Test checks whether your SLA holds while Chaos Mesh breaks an app in Kubernetes, and Enhanced UI restyles JMeter with light and dark modes, fonts and zoom. Both are off by default. Telemetry enabled by default (opt out via jmeter.ai.telemetry.enabled=false or FEATHER_WAND_TELEMETRY=0).",
+        "downloadUrl": "https://github.com/QAInsights/jmeter-ai/releases/download/v4.2.0/jmeter-agent-4.2.0.jar",
+        "depends": [
+          "jmeter-core",
+          "jmeter-components"
+        ]
       }
     }
   },
